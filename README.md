@@ -208,28 +208,6 @@ The application was compiled using C++17 with compiler warnings enabled. A synth
 
 The actual console output is included in `test_output.txt`.
 
-## Limitations
 
-The application analyzes previously captured network traffic rather than monitoring network traffic in real time.
 
-The firewall is a simulation and does not block actual network connections. Traffic alerts use fixed thresholds and do not prove that malicious activity has occurred.
 
-The binary search tree is not self-balancing, which may reduce performance with certain input sequences. The CSV parser does not support multiline quoted fields.
-
-Firewall rules are not saved after the program terminates.
-
-## Future Improvements
-
-- Implement real-time packet processing.
-- Use a self-balancing binary search tree.
-- Implement configurable traffic alert thresholds.
-- Add persistent firewall rules.
-- Reduce duplicate packet storage.
-- Add automated regression testing.
-- Develop a graphical user interface.
-
-## Conclusion
-
-The Network Security Analyzer demonstrates how multiple data structures and algorithms can work together to solve a practical cybersecurity problem.
-
-The project provides experience with network traffic analysis, searching, sorting, file processing, error handling, and algorithm complexity while demonstrating the concepts covered throughout CS 210.
